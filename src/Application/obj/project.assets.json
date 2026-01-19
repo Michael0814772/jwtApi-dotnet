@@ -1,11 +1,30 @@
 {
   "version": 3,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "JwtApi.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/JwtApi.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/JwtApi.Domain.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "JwtApi.Domain/1.0.0": {
+      "type": "project",
+      "path": "../Domain/JwtApi.Domain.csproj",
+      "msbuildProject": "../Domain/JwtApi.Domain.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "JwtApi.Domain >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "/Users/sp56/.nuget/packages/": {}
@@ -31,7 +50,11 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/Users/sp56/dotnet/JwtApi/src/Domain/JwtApi.Domain.csproj": {
+              "projectPath": "/Users/sp56/dotnet/JwtApi/src/Domain/JwtApi.Domain.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

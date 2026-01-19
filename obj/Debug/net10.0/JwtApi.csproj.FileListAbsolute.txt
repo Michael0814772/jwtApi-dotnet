@@ -129,7 +129,6 @@
 /Users/sp56/dotnet/JwtApi/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 /Users/sp56/dotnet/JwtApi/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 /Users/sp56/dotnet/JwtApi/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
-/Users/sp56/dotnet/JwtApi/bin/Debug/net10.0/appsettings.Development.json
 /Users/sp56/dotnet/JwtApi/bin/Debug/net10.0/src/Api/appsettings.json
 /Users/sp56/dotnet/JwtApi/bin/Debug/net10.0/appsettings.json
 /Users/sp56/dotnet/JwtApi/bin/Debug/net10.0/src/Api/appsettings.Development.json
@@ -142,3 +141,4 @@
 /Users/sp56/dotnet/JwtApi/bin/Debug/net10.0/src/Domain/obj/project.assets.json
 /Users/sp56/dotnet/JwtApi/bin/Debug/net10.0/src/Infrastructure/obj/JwtApi.Infrastructure.csproj.nuget.dgspec.json
 /Users/sp56/dotnet/JwtApi/bin/Debug/net10.0/src/Infrastructure/obj/project.assets.json
+/Users/sp56/dotnet/JwtApi/obj/Debug/net10.0/JwtApi.sourcelink.json
